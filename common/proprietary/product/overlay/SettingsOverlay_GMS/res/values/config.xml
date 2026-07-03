@@ -5,18 +5,18 @@
 -->
 <resources>
     <!-- List of packages that should be allowlisted for slice uri access. Do not translate -->
-    <string-array name="slice_allowlist_package_names">
+    <string-array name="slice_allowlist_package_names" translatable="false">
         <item>com.google.android.gms</item>
         <item>com.google.android.googlequicksearchbox</item>
     </string-array>
 
     <!-- List of packages that should be allowlisted for slice uri access for debugging purpose. Do not translate -->
-    <string-array name="slice_allowlist_package_names_for_dev">
+    <string-array name="slice_allowlist_package_names_for_dev" translatable="false">
         <item>com.google.android.apps.search.assistant.surfaces.voice.devapp</item>
     </string-array>
 
     <!-- List of a11y components on the device allowed to be enabled by Settings Slices -->
-    <string-array name="config_settings_slices_accessibility_components">
+    <string-array name="config_settings_slices_accessibility_components" translatable="false">
         <item>com.google.android.marvin.talkback/com.android.switchaccess.SwitchAccessService</item>
         <item>com.google.android.marvin.talkback/com.google.android.marvin.talkback.TalkBackService</item>
         <item>com.google.android.marvin.talkback/com.google.android.accessibility.selecttospeak.SelectToSpeakService</item>

@@ -5,7 +5,7 @@
 -->
 <resources>
     <!-- A list of apps to be removed from the managed profile by a particular vendor. -->
-    <string-array name="vendor_disallowed_apps_managed_profile">
+    <string-array name="vendor_disallowed_apps_managed_profile" translatable="false">
         <item>com.google.android.apps.healthdata</item>
         <item>com.google.android.apps.stargate</item>
     </string-array>

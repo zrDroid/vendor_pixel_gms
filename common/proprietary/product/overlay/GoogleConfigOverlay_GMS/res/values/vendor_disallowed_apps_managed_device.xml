@@ -5,7 +5,7 @@
 -->
 <resources>
     <!-- A list of apps to be removed from the managed device by a particular vendor. -->
-    <string-array name="vendor_disallowed_apps_managed_device">
+    <string-array name="vendor_disallowed_apps_managed_device" translatable="false">
         <item>com.google.android.apps.healthdata</item>
     </string-array>
 </resources>

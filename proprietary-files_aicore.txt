@@ -1,4 +1,4 @@
-# Extracted from caiman-ota-bp4a.251205.006
+# Extracted from blazer-ota-cp2a.260605.012
 
 # AICore
-product/priv-app/AICorePrebuilt-aicore_20250130.00_RC01/AICorePrebuilt-aicore_20250130.00_RC01.apk;PRESIGNED
+product/priv-app/AICorePrebuilt-aicore_20260302.01_RC00/AICorePrebuilt-aicore_20260302.01_RC00.apk;PRESIGNED

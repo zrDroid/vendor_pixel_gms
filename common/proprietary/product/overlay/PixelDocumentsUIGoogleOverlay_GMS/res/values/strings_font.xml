@@ -5,8 +5,8 @@
 -->
 <resources>
     <!-- Name of the body font family. If empty, falls back to platform default -->
-    <string name="config_fontFamily">google-sans</string>
+    <string name="config_fontFamily" translatable="false">google-sans</string>
 
     <!-- Name of the body font family medium. -->
-    <string name="config_fontFamilyMedium">google-sans-medium</string>
+    <string name="config_fontFamilyMedium" translatable="false">google-sans-medium</string>
 </resources>

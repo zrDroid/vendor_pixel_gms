@@ -5,12 +5,12 @@
 -->
 <resources>
     <!-- Class name for the default main dialer activity [DO NOT TRANSLATE] -->
-    <string name="dialer_default_class">com.google.android.dialer.extensions.GoogleDialtactsActivity</string>
+    <string name="dialer_default_class" translatable="false">com.google.android.dialer.extensions.GoogleDialtactsActivity</string>
 
     <!-- Determines if the granting of temporary location permission to the default dialer
          during an emergency call should be allowed. -->
     <bool name="grant_location_permission_enabled">true</bool>
 
-    <!-- When true, logcat collection will be enabled for all emergency calls. -->
+    <!-- NOTE: THIS DOES NOTHING. -->
     <bool name="enable_logcat_collection_for_all_emergency_calls">true</bool>
 </resources>

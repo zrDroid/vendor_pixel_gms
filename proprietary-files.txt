@@ -1,4 +1,4 @@
-# Extracted from caiman-ota-bp4a.251205.006
+# Extracted from blazer-ota-cp2a.260605.012
 
 # AndroidAuto
 product/priv-app/AndroidAutoStubPrebuilt/AndroidAutoStubPrebuilt.apk;PRESIGNED
@@ -10,7 +10,7 @@ product/app/TrichromeLibrary-Stub/TrichromeLibrary-Stub.apk;PRESIGNED
 product/app/TrichromeLibrary/TrichromeLibrary.apk.gz
 product/app/WebViewGoogle-Stub/WebViewGoogle-Stub.apk;OVERRIDES=webview;PRESIGNED
 product/app/WebViewGoogle/WebViewGoogle.apk.gz
-product/priv-app/ScribePrebuilt_v8.4.773573318/ScribePrebuilt_v8.4.773573318.apk;PRESIGNED
+product/priv-app/ScribePrebuilt_v8.7.880674799/ScribePrebuilt_v8.7.880674799.apk;PRESIGNED
 
 # Calculator
 product/app/CalculatorGooglePrebuilt_85006267/CalculatorGooglePrebuilt_85006267.apk;OVERRIDES=ExactCalculator;PRESIGNED
@@ -19,14 +19,14 @@ product/app/CalculatorGooglePrebuilt_85006267/CalculatorGooglePrebuilt_85006267.
 product/app/CalendarGooglePrebuilt/CalendarGooglePrebuilt.apk;OVERRIDES=Calendar2,Calendar,Etar;PRESIGNED
 
 # Clock
-product/priv-app/PrebuiltDeskClockGoogle_76007351/PrebuiltDeskClockGoogle_76007351.apk;OVERRIDES=DeskClock;PRESIGNED
+product/priv-app/PrebuiltDeskClockGoogle_76042511/PrebuiltDeskClockGoogle_76042511.apk;OVERRIDES=DeskClock;PRESIGNED
 
 # Device Personalization Services
-product/priv-app/DevicePersonalizationPrebuiltPixel2024-playstore_aiai_20250306.00_RC10/DevicePersonalizationPrebuiltPixel2024-playstore_aiai_20250306.00_RC10.apk;PRESIGNED
+product/priv-app/DevicePersonalizationAiAiPrebuiltPixel2025/DevicePersonalizationAiAiPrebuiltPixel2025.apk;PRESIGNED
 
 # ExtServices
 system/etc/permissions/privapp_allowlist_com.google.android.ext.services.xml|cff72cd3f779c862506e48150c3f51f63aed98e3
-system/priv-app/GoogleExtServices/GoogleExtServices.apk;OVERRIDES=ExtServices;PRESIGNED|205976a840332d76ed8d2a23cc44429257c93c02
+system/priv-app/GoogleExtServices/GoogleExtServices.apk;OVERRIDES=ExtServices;PRESIGNED|41a25a999723927d23aafbf7fe4043bb43d475ea
 
 # Files
 product/priv-app/FilesPrebuilt/FilesPrebuilt.apk;PRESIGNED
@@ -57,12 +57,11 @@ product/priv-app/PrebuiltGmsCore/m/independent/AndroidPlatformServices/AndroidPl
 product/priv-app/PrebuiltGmsCore/m/optional/MlkitBarcodeUIPrebuilt.apk;PRESIGNED
 product/priv-app/PrebuiltGmsCore/m/optional/TfliteDynamitePrebuilt.apk;PRESIGNED
 product/priv-app/PrebuiltGmsCore/m/optional/VisionBarcodePrebuilt.apk;PRESIGNED
-product/priv-app/PrebuiltGmsCoreVic/PrebuiltGmsCoreVic.apk;PRESIGNED
 system/app/GoogleExtShared/GoogleExtShared.apk;OVERRIDES=ExtShared;PRESIGNED
 system_ext/priv-app/GoogleServicesFramework/GoogleServicesFramework.apk;PRESIGNED
 
 # Intelligence
-product/priv-app/DeviceIntelligenceNetworkPrebuilt-astrea_20240329.00_RC02/DeviceIntelligenceNetworkPrebuilt-astrea_20240329.00_RC02.apk;PRESIGNED
+product/priv-app/DeviceIntelligenceNetworkPrebuiltAstrea/DeviceIntelligenceNetworkPrebuiltAstrea.apk;PRESIGNED
 product/priv-app/SettingsIntelligenceGooglePrebuilt/SettingsIntelligenceGooglePrebuilt.apk;PRESIGNED
 
 # Keyboard
@@ -146,7 +145,7 @@ product/usr/srec/en-US/voice_match/MARBLE_speakerid.tflite
 product/usr/srec/en-US/voice_match/MARBLE_voice_filter.tflite
 
 # Overlay
-product/overlay/ContactsProvider__caiman__auto_generated_rro_product.apk:product/overlay/ContactsProviderOverlay_GMS.apk;MAKE_COPY_RULE_ONLY
+product/overlay/ContactsProvider__blazer__auto_generated_rro_product.apk:product/overlay/ContactsProviderOverlay_GMS.apk;MAKE_COPY_RULE_ONLY
 product/overlay/GoogleConfigOverlay.apk:product/overlay/GoogleConfigOverlay_GMS.apk;MAKE_COPY_RULE_ONLY
 product/overlay/GoogleWebViewOverlay.apk:product/overlay/GoogleWebViewOverlay_GMS.apk;MAKE_COPY_RULE_ONLY
 product/overlay/PixelConfigOverlay2018.apk:product/overlay/PixelConfigOverlay2018_GMS.apk;MAKE_COPY_RULE_ONLY
@@ -154,15 +153,14 @@ product/overlay/PixelConfigOverlay2019.apk:product/overlay/SystemUIGXOverlay_GMS
 product/overlay/PixelConfigOverlay2019Midyear.apk:product/overlay/PixelConfigOverlay2019Midyear_GMS.apk;MAKE_COPY_RULE_ONLY
 product/overlay/PixelConfigOverlay2021.apk:product/overlay/PixelConfigOverlay2021_GMS.apk;MAKE_COPY_RULE_ONLY
 product/overlay/PixelConfigOverlayCommon.apk:product/overlay/PixelConfigOverlayCommon_GMS.apk;MAKE_COPY_RULE_ONLY
-product/overlay/PixelDocumentsUIGoogleOverlay/PixelDocumentsUIGoogleOverlay.apk:product/overlay/PixelDocumentsUIGoogleOverlay_GMS.apk;MAKE_COPY_RULE_ONLY
 product/overlay/PixelSetupWizardOverlay2024.apk:product/overlay/PixelSetupWizardOverlay2024_GMS.apk;MAKE_COPY_RULE_ONLY
 product/overlay/PixelSetupWizardOverlayExpressive.apk:product/overlay/PixelSetupWizardOverlayExpressive_GMS.apk;MAKE_COPY_RULE_ONLY
-product/overlay/SettingsGoogle__caiman__auto_generated_rro_product.apk:product/overlay/SettingsOverlay_GMS.apk;MAKE_COPY_RULE_ONLY
-product/overlay/SettingsProvider__caiman__auto_generated_rro_product.apk:product/overlay/SettingsProviderOverlay_GMS.apk;MAKE_COPY_RULE_ONLY
-product/overlay/SystemUIGoogle__caiman__auto_generated_rro_product.apk:product/overlay/SystemUIOverlay_GMS.apk;MAKE_COPY_RULE_ONLY
-product/overlay/TeleService__caiman__auto_generated_rro_product.apk:product/overlay/TeleServiceOverlay_GMS.apk;MAKE_COPY_RULE_ONLY
-product/overlay/Telecom__caiman__auto_generated_rro_product.apk:product/overlay/TelecomOverlay_GMS.apk;MAKE_COPY_RULE_ONLY
-product/overlay/framework-res__caiman__auto_generated_rro_product.apk:product/overlay/framework-resOverlay_GMS.apk;MAKE_COPY_RULE_ONLY
+product/overlay/SettingsGoogle__blazer__auto_generated_rro_product.apk:product/overlay/SettingsOverlay_GMS.apk;MAKE_COPY_RULE_ONLY
+product/overlay/SettingsProvider__blazer__auto_generated_rro_product.apk:product/overlay/SettingsProviderOverlay_GMS.apk;MAKE_COPY_RULE_ONLY
+product/overlay/SystemUIGoogle__blazer__auto_generated_rro_product.apk:product/overlay/SystemUIOverlay_GMS.apk;MAKE_COPY_RULE_ONLY
+product/overlay/TeleService__blazer__auto_generated_rro_product.apk:product/overlay/TeleServiceOverlay_GMS.apk;MAKE_COPY_RULE_ONLY
+product/overlay/TelecomOverlayDeprecatedGoogle.apk:product/overlay/TelecomOverlayDeprecatedGoogle_GMS.apk;MAKE_COPY_RULE_ONLY
+product/overlay/framework-res__blazer__auto_generated_rro_product.apk:product/overlay/framework-resOverlay_GMS.apk;MAKE_COPY_RULE_ONLY
 
 # NgaResources
 product/app/NgaResources/NgaResources.apk;PRESIGNED
@@ -192,24 +190,23 @@ product/priv-app/SafetyHubPrebuilt/SafetyHubPrebuilt.apk;OVERRIDES=EmergencyInfo
 system_ext/app/EmergencyInfoGoogleNoUi/EmergencyInfoGoogleNoUi.apk
 
 # Security
-product/app/DevicePolicyPrebuilt-v10334460/DevicePolicyPrebuilt-v10334460.apk;PRESIGNED
+product/app/DevicePolicyPrebuilt-v10572820/DevicePolicyPrebuilt-v10572820.apk;PRESIGNED
 product/etc/security/fsverity/gms_fsverity_cert.der
 product/etc/security/fsverity/play_store_fsi_cert.der
 
 # Setup
 product/etc/permissions/com.google.android.apps.setupwizard.searchselector.xml
-product/priv-app/GoogleOneTimeInitializer/GoogleOneTimeInitializer.apk;OVERRIDES=OneTimeInitializer;PRESIGNED
-product/priv-app/GoogleRestorePrebuilt-v842048/GoogleRestorePrebuilt-v842048.apk;PRESIGNED
+product/priv-app/GoogleRestorePrebuilt-v1007163/GoogleRestorePrebuilt-v1007163.apk;PRESIGNED
 product/priv-app/PartnerSetupPrebuilt/PartnerSetupPrebuilt.apk;PRESIGNED
 product/priv-app/SearchSelectorPrebuilt/SearchSelectorPrebuilt.apk;PRESIGNED
-product/priv-app/SetupWizardPrebuilt_v811313066/SetupWizardPrebuilt_v811313066.apk;OVERRIDES=Provision;PRESIGNED
-system_ext/priv-app/SetupWizardPixelPrebuilt_v802960446/SetupWizardPixelPrebuilt_v802960446.apk;OVERRIDES=LineageSetupWizard;PRESIGNED
+product/priv-app/SetupWizardPrebuilt_versioned/SetupWizardPrebuilt_versioned.apk;OVERRIDES=Provision;PRESIGNED
+system_ext/priv-app/SetupWizardPixelPrebuilt_versioned/SetupWizardPixelPrebuilt_versioned.apk;OVERRIDES=LineageSetupWizard;PRESIGNED
 
 # Sound
-product/app/SoundAmplifierPrebuilt_v4.8.758106410/SoundAmplifierPrebuilt_v4.8.758106410.apk;PRESIGNED
+product/app/SoundAmplifierPrebuilt_v4.91.886631805/SoundAmplifierPrebuilt_v4.91.886631805.apk;PRESIGNED
 
 # Switch Access
-product/app/SwitchAccessPrebuilt_1.16.0.726766860/SwitchAccessPrebuilt_1.16.0.726766860.apk;PRESIGNED
+product/app/SwitchAccessPrebuilt_1.17.0.877181440/SwitchAccessPrebuilt_1.17.0.877181440.apk;PRESIGNED
 
 # Sysconfig
 product/etc/preferred-apps/google.xml

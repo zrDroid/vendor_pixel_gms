@@ -5,5 +5,5 @@
 -->
 <resources>
     <!-- Package name for the contacts metadata syncadapter [DO NOT TRANSLATE] -->
-    <string name="metadata_sync_pacakge">com.google.android.gms</string>
+    <string name="metadata_sync_pacakge" translatable="false">com.google.android.gms</string>
 </resources>

@@ -4,7 +4,7 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources>
-    <bool name="show_pixel_personalization_illustration">false</bool>
+    <bool name="moment_use_static_layout">true</bool>
 
-    <bool name="skip_decision_point_action">true</bool>
+    <bool name="show_pixel_personalization_illustration">false</bool>
 </resources>
