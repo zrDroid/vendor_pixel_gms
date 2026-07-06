@@ -43,6 +43,7 @@ product/priv-app/Velvet/Velvet.apk;OVERRIDES=QuickSearchBox;PRESIGNED
 product/app/PrebuiltGmail/PrebuiltGmail.apk;OVERRIDES=Email;PRESIGNED
 
 # Google Play
+product/apex/com.google.android.gmssystem.prodvic.apex;EXTRACT_ONLY
 product/priv-app/ConfigUpdater/ConfigUpdater.apk;PRESIGNED
 product/priv-app/Phonesky/Phonesky.apk;PRESIGNED
 product/priv-app/PrebuiltGmsCore/app_chimera/m/PrebuiltGmsCoreVic_AdsDynamite/PrebuiltGmsCoreVic_AdsDynamite.apk;PRESIGNED
@@ -171,7 +172,6 @@ product/etc/default-permissions/default-permissions-com.google.android.apps.pixe
 product/etc/default-permissions/default-permissions-safetyhub.xml
 product/etc/default-permissions/default-permissions.xml
 product/etc/permissions/privapp-permissions-google-p.xml
-product/etc/permissions/split-permissions-google.xml
 system/etc/permissions/privapp-permissions-google.xml
 system_ext/etc/permissions/privapp-permissions-google-se.xml
 
@@ -210,6 +210,7 @@ product/app/SwitchAccessPrebuilt_1.17.0.877181440/SwitchAccessPrebuilt_1.17.0.87
 
 # Sysconfig
 product/etc/preferred-apps/google.xml
+product/etc/sysconfig/allowed_apex_com.google.android.gmssystem.xml
 product/etc/sysconfig/contextual_search.xml
 product/etc/sysconfig/game_service.xml
 product/etc/sysconfig/google-hiddenapi-package-whitelist.xml

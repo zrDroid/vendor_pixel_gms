@@ -927,3 +927,13 @@ android_app_import {
     privileged: true,
     product_specific: true,
 }
+
+prebuilt_apex {
+    name: "com.google.android.gmssystem.prodvic",
+    owner: "pixel/gms",
+    src: "proprietary/product/apex/com.google.android.gmssystem.prodvic.apex",
+    filename: "com.google.android.gmssystem.prodvic.apex",
+    installable: false,
+    product_specific: true,
+}
+
