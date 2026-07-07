@@ -9,7 +9,6 @@ PRODUCT_COPY_FILES += \
     vendor/pixel/gms/common/proprietary/product/apex/com.google.android.gmssystem.prodvic.apex:$(TARGET_COPY_OUT_PRODUCT)/apex/com.google.android.gmssystem.prodvic.apex \
     vendor/pixel/gms/common/proprietary/product/app/Chrome/Chrome.apk.gz:$(TARGET_COPY_OUT_PRODUCT)/app/Chrome/Chrome.apk.gz \
     vendor/pixel/gms/common/proprietary/product/app/TrichromeLibrary/TrichromeLibrary.apk.gz:$(TARGET_COPY_OUT_PRODUCT)/app/TrichromeLibrary/TrichromeLibrary.apk.gz \
-    vendor/pixel/gms/common/proprietary/product/app/WebViewGoogle/WebViewGoogle.apk.gz:$(TARGET_COPY_OUT_PRODUCT)/app/WebViewGoogle/WebViewGoogle.apk.gz \
     vendor/pixel/gms/common/proprietary/product/etc/default-permissions/default-permissions-com.google.android.apps.pixel.agent.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/default-permissions/default-permissions-com.google.android.apps.pixel.agent.xml \
     vendor/pixel/gms/common/proprietary/product/etc/default-permissions/default-permissions-safetyhub.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/default-permissions/default-permissions-safetyhub.xml \
     vendor/pixel/gms/common/proprietary/product/etc/default-permissions/default-permissions.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/default-permissions/default-permissions.xml \
@@ -141,7 +140,6 @@ PRODUCT_PACKAGES += \
     SoundAmplifierPrebuilt_v4.91.886631805 \
     SwitchAccessPrebuilt_1.17.0.877181440 \
     TrichromeLibrary-Stub \
-    WebViewGoogle-Stub \
     talkback \
     AndroidAutoStubPrebuilt \
     ConfigUpdater \

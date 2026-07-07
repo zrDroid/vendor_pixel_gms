@@ -352,21 +352,6 @@ android_app_import {
 }
 
 android_app_import {
-    name: "WebViewGoogle-Stub",
-    owner: "pixel/gms",
-    apk: "proprietary/product/app/WebViewGoogle-Stub/WebViewGoogle-Stub.apk",
-    overrides: [
-        "webview",
-    ],
-    preprocessed: true,
-    presigned: true,
-    dex_preopt: {
-        enabled: false,
-    },
-    product_specific: true,
-}
-
-android_app_import {
     name: "talkback",
     owner: "pixel/gms",
     apk: "proprietary/product/app/talkback/talkback.apk",
