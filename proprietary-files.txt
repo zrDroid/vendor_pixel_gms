@@ -4,7 +4,7 @@
 product/priv-app/AndroidAutoStubPrebuilt/AndroidAutoStubPrebuilt.apk;PRESIGNED
 
 # Browser
-product/app/Chrome-Stub/Chrome-Stub.apk;OVERRIDES=webview,Browser2,Jelly;PRESIGNED
+product/app/Chrome-Stub/Chrome-Stub.apk;OVERRIDES=Browser2;PRESIGNED
 product/app/Chrome/Chrome.apk.gz
 product/app/TrichromeLibrary-Stub/TrichromeLibrary-Stub.apk;PRESIGNED
 product/app/TrichromeLibrary/TrichromeLibrary.apk.gz

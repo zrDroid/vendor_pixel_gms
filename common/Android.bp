@@ -151,9 +151,7 @@ android_app_import {
     owner: "pixel/gms",
     apk: "proprietary/product/app/Chrome-Stub/Chrome-Stub.apk",
     overrides: [
-        "webview",
         "Browser2",
-        "Jelly",
     ],
     preprocessed: true,
     presigned: true,
@@ -936,4 +934,3 @@ prebuilt_apex {
     installable: false,
     product_specific: true,
 }
-
