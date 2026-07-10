@@ -84,6 +84,7 @@ _TEXT_SUBSTITUTIONS = [
     ('com.google.android.apps.nexuslauncher', 'com.android.launcher3'),
     ('com.android.documentsui', 'com.google.android.documentsui'),
     ('@style/Theme.DeviceDefault', '@android:style/Theme.DeviceDefault'),
+    ('com.google.android.webview', 'com.android.webview'),
 ]
 
 

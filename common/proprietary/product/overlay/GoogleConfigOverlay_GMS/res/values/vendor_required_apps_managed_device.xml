@@ -33,7 +33,7 @@
         <item>com.google.android.apps.tycho</item>
         <item>com.google.android.apps.internal.betterbug</item>
         <item>com.google.android.apps.internal.gyotaku</item>
-        <item>com.google.android.webview</item>
+        <item>com.android.webview</item>
         <item>com.google.android.trichromelibrary</item>
     </string-array>
 </resources>

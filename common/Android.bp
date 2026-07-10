@@ -154,7 +154,6 @@ android_app_import {
     owner: "pixel/gms",
     apk: "proprietary/product/app/Chrome-Stub/Chrome-Stub.apk",
     overrides: [
-        "webview",
         "Browser2",
         "Jelly",
     ],
@@ -349,21 +348,6 @@ android_app_import {
     name: "TrichromeLibrary-Stub",
     owner: "pixel/gms",
     apk: "proprietary/product/app/TrichromeLibrary-Stub/TrichromeLibrary-Stub.apk",
-    preprocessed: true,
-    presigned: true,
-    dex_preopt: {
-        enabled: false,
-    },
-    product_specific: true,
-}
-
-android_app_import {
-    name: "WebViewGoogle-Stub",
-    owner: "pixel/gms",
-    apk: "proprietary/product/app/WebViewGoogle-Stub/WebViewGoogle-Stub.apk",
-    overrides: [
-        "webview",
-    ],
     preprocessed: true,
     presigned: true,
     dex_preopt: {

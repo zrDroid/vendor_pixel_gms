@@ -4,12 +4,10 @@
 product/priv-app/AndroidAutoStubPrebuilt/AndroidAutoStubPrebuilt.apk;PRESIGNED
 
 # Browser
-product/app/Chrome-Stub/Chrome-Stub.apk;OVERRIDES=webview,Browser2,Jelly;PRESIGNED
+product/app/Chrome-Stub/Chrome-Stub.apk;OVERRIDES=Browser2,Jelly;PRESIGNED
 product/app/Chrome/Chrome.apk.gz
 product/app/TrichromeLibrary-Stub/TrichromeLibrary-Stub.apk;PRESIGNED
 product/app/TrichromeLibrary/TrichromeLibrary.apk.gz
-product/app/WebViewGoogle-Stub/WebViewGoogle-Stub.apk;OVERRIDES=webview;PRESIGNED
-product/app/WebViewGoogle/WebViewGoogle.apk.gz
 product/priv-app/ScribePrebuilt_v8.7.880674799/ScribePrebuilt_v8.7.880674799.apk;PRESIGNED
 
 # Calculator
@@ -149,7 +147,6 @@ product/usr/srec/en-US/voice_match/MARBLE_voice_filter.tflite
 # Overlay
 product/overlay/ContactsProvider__blazer__auto_generated_rro_product.apk:product/overlay/ContactsProviderOverlay_GMS.apk;MAKE_COPY_RULE_ONLY
 product/overlay/GoogleConfigOverlay.apk:product/overlay/GoogleConfigOverlay_GMS.apk;MAKE_COPY_RULE_ONLY
-product/overlay/GoogleWebViewOverlay.apk:product/overlay/GoogleWebViewOverlay_GMS.apk;MAKE_COPY_RULE_ONLY
 product/overlay/PixelConfigOverlay2018.apk:product/overlay/PixelConfigOverlay2018_GMS.apk;MAKE_COPY_RULE_ONLY
 product/overlay/PixelConfigOverlay2019.apk:product/overlay/SystemUIGXOverlay_GMS.apk;MAKE_COPY_RULE_ONLY
 product/overlay/PixelConfigOverlay2019Midyear.apk:product/overlay/PixelConfigOverlay2019Midyear_GMS.apk;MAKE_COPY_RULE_ONLY

@@ -2,7 +2,6 @@ PRODUCT_PACKAGES += \
     ContactsProviderOverlay_GMS \
     FrameworkResOverlay_GMS \
     GoogleConfigOverlay_GMS \
-    GoogleWebViewOverlay_GMS \
     PixelConfigOverlay2018_GMS \
     PixelConfigOverlay2019Midyear_GMS \
     PixelConfigOverlay2021_GMS \
